@@ -439,4 +439,4 @@ if __name__ == "__main__":
     print(f"PixelForge running at http://localhost:{port}")
     if not os.environ.get("OPENAI_API_KEY"):
         print("Warning: OPENAI_API_KEY is not set. Generation will fail until it is.")
-    ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()
+    ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
